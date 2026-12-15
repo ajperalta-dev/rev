@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Demo cuenta">
+  <title>Demo de cuenta</title>
+  <link rel="icon" href="assets/icon.jpeg">
+  <link rel="apple-touch-icon" href="assets/icon.jpeg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="phone" aria-label="Demostración de una cuenta restringida">
+    <section class="screen splash active" id="splash" aria-label="Apertura" aria-hidden="false">
+      <img src="assets/splash.jpeg" alt="Revolut" fetchpriority="high">
+    </section>
+    <section class="screen login" id="login" aria-label="Inicio de sesión simulado" aria-hidden="true" inert>
+      <img src="assets/login.jpeg" alt="Buenas noches, Agustin Jorge">
+      <div class="biometric" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none"><path d="M23 8H16a8 8 0 0 0-8 8v7m33-15h7a8 8 0 0 1 8 8v7M8 41v7a8 8 0 0 0 8 8h7m33-15v7a8 8 0 0 1-8 8h-7M22 25v5m20-5v5M32 25v13h-5m-5 6q10 8 20 0"/></svg>
+        <span class="scan-line"></span>
+      </div>
+      <div class="login-status" role="status"><span class="spinner"></span> Iniciando sesión de demostración…</div>
+    </section>
+    <section class="screen account" id="account" aria-label="Cuenta de demostración" aria-hidden="true" inert>
+      <img src="assets/account.jpeg" alt="Pantalla de cuenta de referencia, con saldo de 0,11 euros">
+      <button class="account-action" id="show-restriction">Ver estado de la cuenta</button>
+      <button class="replay" id="replay" aria-label="Repetir la animación">↻ Repetir</button>
+    </section>
+    <div class="demo-label">SIMULACIÓN · NO OFICIAL</div>
+    <div class="overlay" id="overlay" hidden>
+      <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="restriction-title" aria-describedby="restriction-description" tabindex="-1">
+        <div class="handle" aria-hidden="true"></div>
+        <svg class="error-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="m12 12 24 24m0-24L12 36"/></svg>
+        <h1 id="restriction-title">Cuenta restringida</h1>
+        <p id="restriction-description">Tu cuenta está temporalmente restringida mientras revisamos algunos datos. Durante este proceso, algunas funciones pueden no estar disponibles.</p>
+        <p>Consulta las notificaciones de tu cuenta para saber si necesitas aportar información adicional.</p>
+        <span class="example-label">Mensaje de ejemplo · No indica el estado real de una cuenta</span>
+        <button class="understood" id="understood">Entendido</button>
+      </section>
+    </div>
+    <p class="sr-only" role="status" id="stage-status">Abriendo demostración</p>
+    <noscript><p class="noscript">Activá JavaScript para ver la animación.</p></noscript>
+  </main>
+</body>
+</html>

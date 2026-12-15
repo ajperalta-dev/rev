@@ -1,0 +1,12 @@
+{
+  "name": "Demo de cuenta · Simulación",
+  "short_name": "Demo cuenta",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "es",
+  "icons": [{"src": "assets/icon.jpeg", "sizes": "324x354", "type": "image/jpeg", "purpose": "any"}]
+}
