@@ -18,6 +18,10 @@ Abrir http://localhost:4173. También se puede abrir index.html directamente par
 
 Para probar en la misma red Wi-Fi, abrir en Safari `http://IP-DE-TU-PC:4173` (la conexión debe estar permitida por el firewall). Para instalarla y habilitar el funcionamiento sin conexión, servir esta carpeta desde un alojamiento HTTPS y abrir su dirección en Safari. Usar Compartir → Añadir a pantalla de inicio y abrirla desde el icono. Se trata de una app web, no de un archivo IPA ni de una publicación en App Store.
 
+## Publicar en Vercel
+
+El repositorio incluye `vercel.json` para servir la app como sitio estático. El comando `npm run build` copia únicamente los archivos del navegador a `dist/`. Vercel publica esa carpeta sin ejecutar `server.cjs`, que se usa solo para las pruebas locales. Al subir cambios a la rama conectada, Vercel inicia un nuevo despliegue.
+
 ## Personalizar
 
 - Texto del aviso: index.html.
