@@ -5,7 +5,7 @@ const path = require('node:path');
 const output = path.join(__dirname, 'dist');
 const files = [
   'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'sw.js',
-  'assets/splash.jpeg', 'assets/login.jpeg', 'assets/account.jpeg', 'assets/icon.jpeg',
+  'assets/revolut-icon.png', 'assets/account.jpeg',
 ];
 for (const file of files) {
   const destination = path.join(output, file);

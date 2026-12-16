@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#000000">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Demo cuenta">
-  <title>Demo de cuenta</title>
-  <link rel="icon" href="assets/icon.jpeg">
-  <link rel="apple-touch-icon" href="assets/icon.jpeg">
+  <meta name="apple-mobile-web-app-title" content="Revolut">
+  <title>Revolut</title>
+  <link rel="icon" href="assets/revolut-icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/revolut-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
@@ -17,15 +17,12 @@
 <body>
   <main class="phone" aria-label="Demostración de una cuenta restringida">
     <section class="screen splash active" id="splash" aria-label="Apertura" aria-hidden="false">
-      <img src="assets/splash.jpeg" alt="Revolut" fetchpriority="high">
+      <div class="splash-brand" aria-label="Revolut">Revolut</div>
     </section>
     <section class="screen login" id="login" aria-label="Inicio de sesión simulado" aria-hidden="true" inert>
-      <img src="assets/login.jpeg" alt="Buenas noches, Agustin Jorge">
-      <div class="biometric" aria-hidden="true">
-        <svg viewBox="0 0 64 64" fill="none"><path d="M23 8H16a8 8 0 0 0-8 8v7m33-15h7a8 8 0 0 1 8 8v7M8 41v7a8 8 0 0 0 8 8h7m33-15v7a8 8 0 0 1-8 8h-7M22 25v5m20-5v5M32 25v13h-5m-5 6q10 8 20 0"/></svg>
-        <span class="scan-line"></span>
-      </div>
-      <div class="login-status" role="status"><span class="spinner"></span> Iniciando sesión de demostración…</div>
+      <div class="login-brand" aria-hidden="true">Revolut</div>
+      <div class="face-id" aria-hidden="true"><span></span><span></span><span></span><span></span><i></i><b></b></div>
+      <p class="privacy-status">Esta pantalla está oculta para proteger tu información personal</p>
     </section>
     <section class="screen account" id="account" aria-label="Cuenta de demostración" aria-hidden="true" inert>
       <img src="assets/account.jpeg" alt="Pantalla de cuenta de referencia, con saldo de 0,11 euros">
