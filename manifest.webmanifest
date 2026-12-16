@@ -1,6 +1,6 @@
 {
-  "name": "Revolut",
-  "short_name": "Revolut",
+  "name": "Demo de cuenta",
+  "short_name": "Demo cuenta",
   "id": "./",
   "start_url": "./",
   "scope": "./",

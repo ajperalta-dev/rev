@@ -13,7 +13,7 @@ function showScreen(id) {
     screen.setAttribute('aria-hidden', String(!active));
     screen.inert = !active;
   }
-  status.textContent = { splash: 'Abriendo Revolut', login: 'Comprobación de Face ID', account: 'Cuenta de demostración' }[id];
+  status.textContent = { splash: 'Abriendo demostración', login: 'Inicio de sesión simulado', account: 'Cuenta de demostración' }[id];
 }
 
 function openRestriction() {
@@ -36,9 +36,9 @@ function start() {
   if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
   showScreen('splash');
   timers = [
-    setTimeout(() => showScreen('login'), 3300),
-    setTimeout(() => showScreen('account'), 6000),
-    setTimeout(openRestriction, 7000),
+    setTimeout(() => showScreen('login'), 1800),
+    setTimeout(() => showScreen('account'), 4400),
+    setTimeout(openRestriction, 5100),
   ];
 }
 
