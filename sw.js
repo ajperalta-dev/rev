@@ -1,5 +1,5 @@
-const CACHE = 'account-demo-v8';
-const FILES = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './assets/revolut-icon.svg', './assets/revolut-icon.png', './assets/account.jpeg', './assets/login.jpeg', './assets/splash.jpeg'];
+const CACHE = 'account-demo-v9';
+const FILES = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './assets/revolut-icon.svg', './assets/account.jpeg', './assets/login.jpeg', './assets/splash.jpeg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
 });

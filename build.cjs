@@ -3,9 +3,10 @@ const path = require('node:path');
 
 // Publish only browser assets; the local HTTP server is not a Vercel Function.
 const output = path.join(__dirname, 'dist');
+fs.rmSync(output, { recursive: true, force: true });
 const files = [
   'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'sw.js',
-  'assets/revolut-icon.svg', 'assets/revolut-icon.png', 'assets/account.jpeg', 'assets/login.jpeg', 'assets/splash.jpeg',
+  'assets/revolut-icon.svg', 'assets/account.jpeg', 'assets/login.jpeg', 'assets/splash.jpeg',
 ];
 for (const file of files) {
   const destination = path.join(output, file);
