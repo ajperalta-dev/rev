@@ -36,9 +36,9 @@ function start() {
   if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
   showScreen('splash');
   timers = [
-    setTimeout(() => showScreen('login'), 1800),
-    setTimeout(() => showScreen('account'), 4400),
-    setTimeout(openRestriction, 5100),
+    setTimeout(() => showScreen('login'), 1100),
+    setTimeout(() => showScreen('account'), 3200),
+    setTimeout(openRestriction, 3700),
   ];
 }
 
