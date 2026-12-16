@@ -8,5 +8,8 @@
   "background_color": "#000000",
   "theme_color": "#000000",
   "lang": "es",
-  "icons": [{"src": "assets/revolut-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any"}]
+  "icons": [
+    {"src": "assets/revolut-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
+    {"src": "assets/revolut-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any"}
+  ]
 }
